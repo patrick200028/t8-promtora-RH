@@ -5,11 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>T8 Promotora - Inscrição</title>
     <style>
+        /* Fundo responsivo com imagem e overlay para melhor aparência */
         body {
             font-family: Arial, sans-serif;
-            background: #f5f5f5;
             margin: 0;
             padding: 0;
+            background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+                        url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80') no-repeat center center;
+            background-size: cover;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
         header {
             background-color: #004aad;
@@ -66,6 +71,17 @@
             background-color: #004aad;
             color: white;
             margin-top: 30px;
+        }
+        /* Ajustes responsivos para telas pequenas */
+        @media (max-width: 600px) {
+            main {
+                margin: 20px 16px;
+                padding: 16px;
+            }
+            body {
+                /* evita background-attachment: fixed em dispositivos móveis */
+                background-attachment: scroll;
+            }
         }
     </style>
 </head>
