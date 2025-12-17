@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inscrição Enviada - T8 Promotora</title>
     <style>
+        /* Fundo responsivo com imagem e overlay */
         body {
             margin: 0;
             padding: 0;
             font-family: Arial, sans-serif;
-            background: url('escritorio-moderno-e-minimalista-em-preto-e-branco.jpg') no-repeat center center fixed;
+            background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                        url('https://images.unsplash.com/photo-1520975918057-1a6bdc3b3e6a?auto=format&fit=crop&w=1600&q=80') no-repeat center center;
             background-size: cover;
             display: flex;
             justify-content: center;
@@ -20,11 +22,12 @@
         }
 
         .container {
-            background-color: rgba(0, 74, 173, 0.85); /* azul semitransparente */
-            padding: 40px;
+            background-color: rgba(0, 74, 173, 0.88);
+            padding: 36px 28px;
             border-radius: 12px;
-            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.5);
             max-width: 500px;
+            width: calc(100% - 40px);
         }
 
         h1 {
